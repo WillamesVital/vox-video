@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vox-video",
+  "description": "Vídeos explicativos em colagem editorial, 100% grátis",
+  "owner": {
+    "name": "WillamesVital"
+  },
+  "plugins": [
+    {
+      "name": "vox-video",
+      "description": "Transforma um tema em vídeo explicativo de colagem editorial (recortes de papel, retícula, carimbos, mapas, legendas sincronizadas) sem APIs pagas: edge-tts, Wikimedia Commons, Canvas + Playwright + ffmpeg.",
+      "author": {
+        "name": "WillamesVital"
+      },
+      "source": "./plugins/vox-video",
+      "homepage": "https://github.com/WillamesVital/vox-video",
+      "license": "MIT"
+    }
+  ]
+}

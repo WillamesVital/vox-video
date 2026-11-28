@@ -32,19 +32,37 @@ Funciona melhor em **temas reais** (história, ciência, economia, tecnologia, l
 
 ## Instalação
 
-Requisitos: [Claude Code](https://claude.com/claude-code), Python 3.10+, Node 18+, ffmpeg.
+Requisitos: [Claude Code](https://claude.com/claude-code) (CLI ou app desktop), Python 3.10+, Node 18+, ffmpeg.
+
+### Opção 1: pelo app ou CLI, como plugin (recomendado)
+
+No **app do Claude** (aba Code), abra **Plugins → Adicionar marketplace**, cole `WillamesVital/vox-video`, sincronize e instale o plugin **vox-video**.
+
+No **terminal**:
 
 ```bash
-git clone https://github.com/WillamesVital/vox-video ~/.claude/skills/vox-video
-cd ~/.claude/skills/vox-video/kit
+claude plugin marketplace add WillamesVital/vox-video
+claude plugin install vox-video@vox-video
+```
+
+### Opção 2: como skill avulsa
+
+```bash
+git clone https://github.com/WillamesVital/vox-video
+cp -r vox-video/plugins/vox-video/skills/vox-video ~/.claude/skills/
+```
+
+### Depois de instalar (uma vez)
+
+As dependências de Python e Node podem ser instaladas pelo próprio Claude no primeiro vídeo, porque a skill confere. Para instalar à mão, rode isto na pasta `kit/` da skill instalada:
+
+```bash
 npm install
 npx playwright install chromium
 python -m pip install --user edge-tts numpy pillow
 # opcional, recorte de fundos complexos (IA local e gratuita):
 python -m pip install --user "rembg[cpu]"
 ```
-
-No Windows, troque `~` por `%USERPROFILE%`.
 
 ## Uso
 
@@ -65,7 +83,7 @@ Prefere a sua voz? Grave um arquivo por bloco do roteiro e a skill usa as grava�
 
 ## Exemplo
 
-`kit/examples/qwerty/` tem um filme completo de 38 s ("Por que o teclado é QWERTY?"): roteiro, imagens, spec e créditos. Para renderizar:
+`plugins/vox-video/skills/vox-video/kit/examples/qwerty/` tem um filme completo de 38 s ("Por que o teclado é QWERTY?"): roteiro, imagens, spec e créditos. Para renderizar:
 
 ```bash
 cd kit/tools
@@ -76,6 +94,8 @@ python -P finalizar.py ../examples/qwerty  # trilha, mixagem e render → exampl
 ![Folha de conferência do exemplo](docs/exemplo_qa.jpg)
 
 ## O que tem dentro
+
+Tudo fica em `plugins/vox-video/skills/vox-video/`:
 
 | Arquivo | Função |
 |---|---|

@@ -1,0 +1,12 @@
+{
+  "name": "vox-video",
+  "description": "Transforma um tema em vídeo explicativo de colagem editorial (recortes de papel, retícula, carimbos, mapas, legendas sincronizadas) sem APIs pagas: edge-tts, Wikimedia Commons, Canvas + Playwright + ffmpeg.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WillamesVital"
+  },
+  "homepage": "https://github.com/WillamesVital/vox-video",
+  "repository": "https://github.com/WillamesVital/vox-video",
+  "license": "MIT",
+  "keywords": ["explainer", "video", "motion-graphics", "colagem", "ffmpeg", "edge-tts", "wikimedia-commons", "pt-br"]
+}
