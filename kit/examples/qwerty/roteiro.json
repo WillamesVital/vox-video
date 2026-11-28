@@ -1,0 +1,11 @@
+{
+  "voz": "pt-BR-AntonioNeural",
+  "rate": "+6%",
+  "gap": 0.4,
+  "beats": [
+    {"id": 1, "texto": "Olhe para o seu teclado. As letras estão numa ordem estranha: Q, W, E, R, T, Y. Ninguém escolheria isso por acaso."},
+    {"id": 2, "texto": "Para entender por quê, você precisa voltar a 1873, nos Estados Unidos, numa oficina em Milwaukee."},
+    {"id": 3, "texto": "Ali, Christopher Sholes vende a sua máquina de escrever para a Remington. E a máquina tem um problema: as hastes das letras se enroscam."},
+    {"id": 4, "texto": "A solução é afastar os pares de letras mais comuns. Cento e cinquenta anos depois, as hastes sumiram. O teclado ficou."}
+  ]
+}

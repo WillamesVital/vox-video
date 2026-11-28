@@ -1,0 +1,7 @@
+node_modules/
+**/out/
+**/stills/
+**/audio/
+**/img/_busca/
+*.__video.mp4
+__pycache__/
